@@ -1,0 +1,155 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="source">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="third_party">
+      <UniqueIdentifier>{862fe8d7-299d-4bdb-98a4-82f521e4afd4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dll_main.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="H:\_fast\cheat_backrooms_extractions\cheat_be\cheat\cheat\cheat.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="H:\_fast\cheat_backrooms_extractions\cheat_be\cheat\cheat\cheat_console\cheat_console.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="H:\_fast\cheat_backrooms_extractions\cheat_be\cheat\cheat\cheat_hook\cheat_hook.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="H:\_fast\cheat_backrooms_extractions\cheat_be\cheat\library\gui\gui.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="H:\_fast\cheat_backrooms_extractions\cheat_be\cheat\library\kismet\kismet.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="H:\_fast\cheat_backrooms_extractions\cheat_be\cheat\library\render\render.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\sdk\SDK\CoreUObject_functions.cpp">
+      <Filter>third_party</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\sdk\SDK\Engine_functions.cpp">
+      <Filter>third_party</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\sdk\SDK\Basic.cpp">
+      <Filter>third_party</Filter>
+    </ClCompile>
+    <ClCompile Include="module\visual\visual.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="module\mem_to_file\mem_to_file.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="module\player\player.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="module\visual\visual_handle\visual_handle.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="module\visual\visual_lib\visual_lib.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\minhook\src\buffer.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\minhook\src\hde\hde32.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\minhook\src\hde\hde64.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\minhook\src\hook.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\minhook\src\trampoline.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\sdk\SDK\AC_Vitals_functions.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\sdk\SDK\BP_MasterCharacter_functions.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="third_party\sdk\SDK\NavigationSystem_functions.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="module\menu\menu.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="module\menu\menu_left\menu_left.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="module\menu\menu_lib\menu_lib.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="module\menu\menu_player\menu_player.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="module\menu\menu_visual\menu_visual.cpp">
+      <Filter>source</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="H:\_fast\cheat_backrooms_extractions\cheat_be\cheat\cheat\cheat.h">
+      <Filter>source</Filter>
+    </ClInclude>
+    <ClInclude Include="H:\_fast\cheat_backrooms_extractions\cheat_be\cheat\cheat\cheat_console\cheat_console.h">
+      <Filter>source</Filter>
+    </ClInclude>
+    <ClInclude Include="H:\_fast\cheat_backrooms_extractions\cheat_be\cheat\cheat\cheat_hook\cheat_hook.h">
+      <Filter>source</Filter>
+    </ClInclude>
+    <ClInclude Include="H:\_fast\cheat_backrooms_extractions\cheat_be\cheat\global\gconst.h">
+      <Filter>source</Filter>
+    </ClInclude>
+    <ClInclude Include="H:\_fast\cheat_backrooms_extractions\cheat_be\cheat\global\gdefine.h">
+      <Filter>source</Filter>
+    </ClInclude>
+    <ClInclude Include="H:\_fast\cheat_backrooms_extractions\cheat_be\cheat\global\gvalue.h">
+      <Filter>source</Filter>
+    </ClInclude>
+    <ClInclude Include="H:\_fast\cheat_backrooms_extractions\cheat_be\cheat\library\gui\gui.h">
+      <Filter>source</Filter>
+    </ClInclude>
+    <ClInclude Include="H:\_fast\cheat_backrooms_extractions\cheat_be\cheat\library\kismet\kismet.h">
+      <Filter>source</Filter>
+    </ClInclude>
+    <ClInclude Include="H:\_fast\cheat_backrooms_extractions\cheat_be\cheat\library\render\render.h">
+      <Filter>source</Filter>
+    </ClInclude>
+    <ClInclude Include="module\visual\visual.h" />
+    <ClInclude Include="module\mem_to_file\mem_to_file.h" />
+    <ClInclude Include="module\player\player.h" />
+    <ClInclude Include="module\visual\visual_handle\visual_handle.h" />
+    <ClInclude Include="module\visual\visual_lib\visual_lib.h" />
+    <ClInclude Include="third_party\minhook\include\MinHook.h" />
+    <ClInclude Include="third_party\minhook\src\buffer.h" />
+    <ClInclude Include="third_party\minhook\src\hde\hde32.h" />
+    <ClInclude Include="third_party\minhook\src\hde\hde64.h" />
+    <ClInclude Include="third_party\minhook\src\hde\pstdint.h" />
+    <ClInclude Include="third_party\minhook\src\hde\table32.h" />
+    <ClInclude Include="third_party\minhook\src\hde\table64.h" />
+    <ClInclude Include="third_party\minhook\src\trampoline.h" />
+    <ClInclude Include="module\menu\menu.h">
+      <Filter>source</Filter>
+    </ClInclude>
+    <ClInclude Include="module\menu\menu_left\menu_left.h">
+      <Filter>source</Filter>
+    </ClInclude>
+    <ClInclude Include="module\menu\menu_lib\menu_lib.h">
+      <Filter>source</Filter>
+    </ClInclude>
+    <ClInclude Include="module\menu\menu_player\menu_player.h">
+      <Filter>source</Filter>
+    </ClInclude>
+    <ClInclude Include="module\menu\menu_visual\menu_visual.h">
+      <Filter>source</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
